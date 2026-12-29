@@ -1,0 +1,6 @@
+# Test 2a. Otwieranie i zamykanie kas (noc)
+start 20:00
+skala 200
+obsluga 5 5
+pojazd 0 10 BRAK zakupy=1-2
+pojazd 0 7  E5   tankowanie=1-2

@@ -1,0 +1,10 @@
+# Test 1. Oblężenie stacji: 100 pojazdów jednocześnie
+start 10:00
+skala 200
+obsluga 1 2
+pojazd 0 35 E5  tankowanie=3-5
+pojazd 0 35 E10 tankowanie=3-5
+pojazd 0 10 LPG tankowanie=3-5
+pojazd 0 10 B7  tankowanie=3-5 ciezarowy
+pojazd 0 5  CNG tankowanie=3-5
+pojazd 0 5  H2  tankowanie=3-5

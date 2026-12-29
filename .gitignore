@@ -1,0 +1,5 @@
+bin/
+obj/
+wyniki/
+*.log
+stacja.fifo

@@ -1,0 +1,18 @@
+# Test 5a. Sygnał 3 (zamkniecie) w minucie 5
+start 10:00
+skala 200
+obsluga 1 1
+pojazd 0 14 E10  tankowanie=10
+pojazd 0 4  EV   tankowanie=40-60
+pojazd 0 3  BRAK zakupy=8
+sygnal 5 3
+pojazd 6 1 E10 tankowanie=10
+pojazd 7 1 E10 tankowanie=10
+pojazd 8 1 E10 tankowanie=10
+pojazd 9 1 E10 tankowanie=10
+pojazd 10 1 E10 tankowanie=10
+pojazd 11 1 E10 tankowanie=10
+pojazd 12 1 E10 tankowanie=10
+pojazd 13 1 E10 tankowanie=10
+pojazd 14 1 E10 tankowanie=10
+pojazd 15 1 E10 tankowanie=10

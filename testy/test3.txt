@@ -1,0 +1,8 @@
+# Test 3. Pełny parking i pierwszeństwo tankujących
+start 10:00
+skala 200
+obsluga 1 1
+pojazd 0 14 BRAK zakupy=15
+pojazd 1 4  E5   tankowanie=2 odjezdza
+pojazd 1 1  LPG  tankowanie=2 odjezdza
+pojazd 2 1  LPG  tankowanie=2
